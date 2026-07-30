@@ -3,6 +3,10 @@
     {
       "source": "/:path*",
       "destination": "http://bore.pub:50921/:path*"
+    },
+    {
+      "source": "/",
+      "destination": "http://bore.pub:50921/"
     }
   ]
 }
